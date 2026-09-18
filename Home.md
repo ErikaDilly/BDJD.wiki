@@ -3,3 +3,4 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 ## Aulas<br>
 1. [Aula 1 - 17/09](https://drive.google.com/file/d/1QYLbHrmy8vK48DRrgQWH3oBWzf11ff_D/view?usp=sharing)<br>
+2. [Aula 2 - 18/09](https://drive.google.com/file/d/15Al_6JuQClr8BlD-yCx4KdMtcl3ECVk7/view?usp=sharing)<br>
