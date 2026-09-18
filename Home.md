@@ -4,3 +4,5 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 ## Aulas<br>
 1. [Aula 1 - 17/09](https://drive.google.com/file/d/1QYLbHrmy8vK48DRrgQWH3oBWzf11ff_D/view?usp=sharing)<br>
 2. [Aula 2 - 18/09](https://drive.google.com/file/d/15Al_6JuQClr8BlD-yCx4KdMtcl3ECVk7/view?usp=sharing)<br>
+       [Atividade Pratica](https://drive.google.com/file/d/1aOEd0llCDWQcNq7I_-Ky6kttsbtXQSWN/view?usp=sharing)<br>
+       [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)
