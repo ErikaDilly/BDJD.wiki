@@ -9,4 +9,3 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 3. [Aula 3 - 21/09](https://drive.google.com/file/d/1ZtezvFedvbnky6T6KAoREHtGqXUtX04K/view?usp=sharing)<br>
 4. [Aula 4 - 22/09](Prática em Laboratório)<br>
 5. [Aula 5 - 23/09](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
-https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=sharing
