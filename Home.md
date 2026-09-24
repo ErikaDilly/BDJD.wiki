@@ -8,5 +8,5 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
        [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>
 3. [Aula 3 - 21/09](https://drive.google.com/file/d/1ZtezvFedvbnky6T6KAoREHtGqXUtX04K/view?usp=sharing)<br>
 4. [Aula 4 - 22/09](Prática em Laboratório)<br>
-5. [Aula 5 - 23/09 - > Atividadade Pratica](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
-6. [Aula 5 - 24/09](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
+5. [Aula 5 - 23/09 -> Atividadade Pratica](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
+6. [Aula 5 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
