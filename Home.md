@@ -11,3 +11,4 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 5. [Aula 5 - 23/09 -> Atividadade Pratica](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
 6. [Aula 6 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
 7. [Aula 7 - 25/09](https://drive.google.com/file/d/1XemeOVBE-txT0ZPp2xNuLXEowdUX-vbQ/view?usp=sharing)<br>
+         [Script SQL — Massa de Dados "Operação Fênix" (FPS)](https://drive.google.com/file/d/1FFzMdjeOUzViHps3cIIdfaLlLBMZtpN4/view?usp=sharing)<br>
