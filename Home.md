@@ -12,4 +12,4 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 6. [Aula 6 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
 7. [Aula 7 - 25/09](https://drive.google.com/file/d/1XemeOVBE-txT0ZPp2xNuLXEowdUX-vbQ/view?usp=sharing)<br>
          [Script SQL — Massa de Dados "Operação Fênix" (FPS)](https://drive.google.com/file/d/1FFzMdjeOUzViHps3cIIdfaLlLBMZtpN4/view?usp=sharing)<br>
-8. [Aula 8 - 28/09](Aula em andamento...)<br>
+8. [Aula 8 - 28/09](https://drive.google.com/file/d/1GHdVbYk6r1up83u55HAG3rYkRbjoO0dw/view?usp=sharing)<br>
